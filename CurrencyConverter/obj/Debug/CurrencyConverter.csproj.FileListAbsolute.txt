@@ -1,0 +1,12 @@
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\Data\2026-12-01.json
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\Data\2026-12-02.json
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\Data\2026-12-03.json
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\Data\2026-12-04.json
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\Data\2026-12-05.json
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\CurrencyConverter.exe.config
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.AssemblyReference.cache
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+C:\Users\MSI\Documents\النشاط2_الهوية_البصرية-20261113T205334Z-1-001\CurrencyConverter-1-navy-violet\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
